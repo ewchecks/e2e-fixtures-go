@@ -1,0 +1,12 @@
+# Security updates only (version updates off: open-pull-requests-limit 0).
+# golang.org/x/crypto is ignored on purpose: it forces exploit-remediate's own fix path (scenario S2).
+# To verify in the first run (E2E stage G2): that security updates honour this ignore.
+version: 2
+updates:
+  - package-ecosystem: gomod
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 0
+    ignore:
+      - dependency-name: golang.org/x/crypto
