@@ -1,0 +1,16 @@
+name: Terraform (fixture, manual only)
+# Scenario S10 (publisher incident): exists so the consumption inventory finds a third-party action pinned to a
+# mutable tag. It runs only when started by hand, never on push or pull request.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  version:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: 1.7.5
+      - run: terraform version
