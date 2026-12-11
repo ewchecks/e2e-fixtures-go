@@ -5,8 +5,8 @@ go 1.26.0
 require (
 	github.com/andybalholm/brotli v1.1.1
 	github.com/mholt/archiver/v3 v3.5.1
-	golang.org/x/crypto v0.0.0-20210513164829-c07d793c2f9a
-	golang.org/x/net v0.0.0-20210614182718-04defd469f4e
+	golang.org/x/crypto v0.51.0
+	golang.org/x/net v0.55.0
 )
 
 require (
@@ -19,5 +19,5 @@ require (
 	github.com/ulikunitz/xz v0.5.9 // indirect
 	github.com/xi2/xz v0.0.0-20171230120015-48954b6210f8 // indirect
 	golang.org/x/sys v0.51.0 // indirect
-	golang.org/x/text v0.3.6 // indirect
+	golang.org/x/text v0.37.0 // indirect
 )
